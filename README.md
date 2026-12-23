@@ -107,6 +107,20 @@ try {
 ```
 ---
 
+## Links
+
+Learn more about the [Spam Detector API](https://sharpapi.com/en/catalog/ai/content-marketing-automation/spam-detector) on SharpAPI.com.
+
+Related APIs on SharpAPI.com:
+
+- [AI Content Detector API](https://sharpapi.com/en/catalog/ai/content-marketing-automation/ai-content-detector)
+- [Address Detector API](https://sharpapi.com/en/catalog/ai/content-marketing-automation/address-detector)
+- [Proofread & Grammar Checker API](https://sharpapi.com/en/catalog/ai/content-marketing-automation/proofread-grammar-checker)
+
+SharpAPI is a product of [A2Z WEB PTE. LTD.](https://a2zweb.co/).
+
+---
+
 ## Changelog
 
 Please see [CHANGELOG](CHANGELOG.md) for more information on what has changed recently.
